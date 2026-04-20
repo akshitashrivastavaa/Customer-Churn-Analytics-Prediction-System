@@ -60,15 +60,6 @@ It includes data cleaning, transformation, dashboard creation, and churn predict
 - Feature importance  
 
 
-## Project Structure
-
-customer-churn-analysis/
-│
-├── sql/        # ETL scripts  
-├── powerbi/    # Dashboard file  
-├── ml/         # Jupyter notebook  
-├── data/       # Dataset  
-
 
 ## Notes
 - Generic dataset  
